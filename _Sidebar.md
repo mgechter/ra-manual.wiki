@@ -1,1 +1,1 @@
-- [Getting Started] (https://github.com/mgechter/ra-manual/wiki/Getting-Started)
+- [Getting Started](https://github.com/mgechter/ra-manual/wiki/Getting-Started)
