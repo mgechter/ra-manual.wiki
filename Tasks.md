@@ -44,5 +44,6 @@ It is not typically the job of the peer reviewer to go over every detail of the 
 
 Once a peer review is complete, the reviewer should make a comment on the card making clear the review is complete and move the task to "Done".
 
+Review should be completed within one week of assignment for review.
 
 
