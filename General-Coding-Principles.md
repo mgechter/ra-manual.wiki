@@ -24,3 +24,40 @@ Logical lines broken across multiple rows (e.g, using `///` in Stata or `...` in
 function [data, options] = format_raw_data(input_1, input_2,...
                                            input_3, input_4);
 ```
+
+Equals signs, arithmetic operators, etc. should be padded with spaces where it improves clarity. Function arguments should be separated with a space after the comma:
+
+```
+my_function(x, y, z)
+```
+
+A large number of related commands that suggests a tabular format should be aligned vertically for easy scanning. E.g.,
+
+```
+cats                  = 10;
+dogs                  = 4;
+tyrannosaurus_rexes   = 1;
+pigeons               = 2;
+pigs                  = 8
+dragons               = 25;
+other_animals         = 5;
+```
+
+## Order functions for linear reading
+
+Remember to order functions for linear reading. E.g.,
+
+```
+function main
+    [code that calls func_I and func_II]
+function func_I
+    [code that calls func_1]
+function func_1
+    [...]
+function func_II
+    [code that calls func_2]
+function func_2
+    [...]
+```
+
+This means the reader can quickly scan the code to see what's happening
