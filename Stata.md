@@ -60,6 +60,6 @@ prog merge_spatial_characteristics
     ...
     ** (3) Save output
 end
-``
+```
 
 In short scripts (such as this example) it may not be necessary to comment (in particular, to comment using numbers), but you will often encounter settings where this increases clarity.
