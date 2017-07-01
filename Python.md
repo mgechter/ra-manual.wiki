@@ -17,6 +17,7 @@ In this format, it may be easier to use the linear format since code can be copy
 - Keep the program short, split into multiple scripts if it exceeds 200 lines
 - Add double returns between blocks of code
 - Include extra commenting to make code blocks immediately distinct
+- Keep each code block as short as possible, split into many well-commented blocks if necessary (see e.g. below).
 
 ## Commenting in linear programs
 
