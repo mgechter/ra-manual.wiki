@@ -6,4 +6,4 @@ Each of you should have a label "X in working on" in Trello. At any point in tim
 
 Reviewers should be added to any card they are reviewing. The card should also be assigned the label "For X's Review" if X is the reviewer for that task.
 
-It is the responsibility of the task's assignee that a review is assigned. If not, ask one of us (e.g. with @mgechter tag).
+It is the responsibility of the task's creator that a review is assigned. If not, ask one of us (e.g. with @mgechter tag).
