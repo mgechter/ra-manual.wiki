@@ -13,6 +13,24 @@ The readme.txt should describe what the directory does, and what are the outputs
 
 The /temp/ directory is not checked in to Github; this is where you should store anything you want to save during your work in the directory but is not a final output of the code.
 
+In cases where there are dependent functions, e.g. in Matlab, these should be stored in /code/depends/. It's perfectly fine to make multiple subdirectories in /depends/ if it makes things clearer.
+
+## Contents of /output/
+
+It's key that the contents of /output/ is easily scannable. We don't want output folders with huge numbers of files with unclear names. So:
+- Use as many subfolders in /output/ as needed to make things as clear as possible. For example, you might have for an analysis directory
+
+```
+/output/figures/employment/initial_period/
+/output/figures/employment/growth/
+/output/figures/employment/pretrends/
+/output/figures/population/
+...
+/output/tables/employment/
+/output/tables/population/
+```
+The aim is to make it readable and scannable.
+- Use intuitive names when naming output. `Regression_output1.tex` is bad but `EmploymentRegression_Main.tex` is good.
 ## File naming
 
 In most languages, scripts can be saved with a number at the beginning (e.g. State, Python). You should save files with number prefixes in the order they should be run. For example, a cleaning directory might contain
@@ -37,5 +55,4 @@ play_results(results)
 ```
 
 In this example, the functions solve_model.m and play_results.m should be stored in /depends/.
-
 
