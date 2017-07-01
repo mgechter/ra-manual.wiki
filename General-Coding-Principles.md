@@ -61,3 +61,46 @@ function func_2
 ```
 
 This means the reader can quickly scan the code to see what's happening
+
+## Use relative paths
+
+Always use relative paths so that scripts can run across team members' machines. Where possible use forward slashes `/` since this are compatible across *nix and windows.
+
+## Define path locations at the top of a script
+
+In many cases (e.g. Stata and Python) we will repeatedly make calls to bring in files from other directories. For examples, in a Stata program in /cleaning/ we may call in multiple datasets from /raw/. At the top of the program, store these locations as globals (this is the one exception where we allow globals!). For example, suppose in our cleaning script we have 
+
+```
+import delimited using ../../../../raw/SECC/Maharashtra.csv, clear
+[More code]
+import delimited using ../../../../GIS/processed/distance_to_mills.csv, clear
+[More code]
+```
+
+These lines are hard to read, so instead at the top of the program we define 
+
+```
+global raw_dir "../../../../raw"
+global GIS_dir "../../../../GIS"
+
+import delimited using "$raw_dir/SECC/Maharashtra.csv", clear
+```
+
+This will make the script easier to read, especially by giving the directories intuitive names.
+
+These same principles are equally important across languages, especially in ArcPy where we will use many references to file directories.
+
+## Use locals, not globals
+
+In programs such as Matlab and Stata, it is possible to store variables/numbers/strings in both locals and globals. Using globals allows the programmer to access a variable that hasn't been defined in a string. For example, suppose we have a Matlab script `function_1` that defines a global variable `x` and calls `function_2` which uses `x`. Then `function_2` would not have to list `x` as an input, since it is available globally to all functions called from `function_1`. However, this is messy as it gets hard to keep track of what has been defined where and thus makes the code more error prone. So be sure to always explicitly give functions the list of all inputs that it requires (in this case, `function_2(x)`).
+
+## Commenting at the top of programs
+
+At the top of main programs (that is, not sub functions in /depends/), you should add a 4-line block of comment line beginnings and include on the 2nd line a brief description of the script. For example, in Stata
+
+```
+*
+* 1_ReadRawData.do: This script reads in raw data and 
+*                   prepares them for analysis
+*
+```
