@@ -1,5 +1,13 @@
 A task is a concrete piece of work for a project, and takes the form of a card on Trello. It may be written by an RA directly, or by one of us.
 
+## Assignee and review
+
+Each task should have an assignee and reviewer. Both members should be assigned to the task:
+- The assignee should have "X is working on" label on the card when they are working on it
+- The reviewer should have "For X review" label on the card
+
+It is the responsibility of the card's author to assign both assignee and reviewer to the card.
+
 ## Task Description and Deliverables
 
 A task should precisely state in the description both its aim and deliverables so that these are immediately clear to someone reading the card who is not familiar with the work done so far. The more detail the better. Importantly, if you write your own card, please stick to this standard because a shorthand explanation for yourself may not be clear to a new reader.
@@ -45,5 +53,4 @@ It is not typically the job of the peer reviewer to go over every detail of the 
 Once a peer review is complete, the reviewer should make a comment on the card making clear the review is complete and move the task to "Done".
 
 Review should be completed within one week of assignment for review.
-
 
