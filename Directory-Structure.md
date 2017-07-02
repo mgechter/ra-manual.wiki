@@ -33,7 +33,7 @@ The aim is to make it readable and scannable.
 - Use intuitive names when naming output. `Regression_output1.tex` is bad but `EmploymentRegression_Main.tex` is good.
 ## File naming
 
-In most languages, scripts can be saved with a number at the beginning (e.g. State, Python). You should save files with number prefixes in the order they should be run. For example, a cleaning directory might contain
+In most languages, scripts can be saved with a number at the beginning (e.g. Stata, Python). You should save files with number prefixes in the order they should be run. For example, a cleaning directory might contain
 
 ```
 1_readRawInputs.do
