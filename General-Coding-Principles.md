@@ -14,7 +14,7 @@ Carriage returns should separate blocks of related commands. Major sections of c
 
 Use spaces rather than tab characters to indent. Many editors automatically insert spaces when you press tab. Others allow this as an option.
 
-Commands inside functions or loops should be indented four spaces.
+Commands inside functions or loops should be indented using one tab.
 
 The first row of every function definition should start at zero indent. Do not use indents to indicate levels of the functional hierarchy (functions, sub-functions, sub-sub-functions, etc.)
 
