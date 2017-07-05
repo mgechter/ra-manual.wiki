@@ -159,7 +159,6 @@ arcpy.ExportXYv_stats(in_features, fields_to_save, "COMMA", outfile, "ADD_FIELD_
 Essentially the same operation is repeated 4 times. We can factorize this code to operate through a loop in exactly the same way we would do in a normal python script:
 
 ```
-
 #
 ## (1) Distance from EC 5 and 6 establishments to CBD and roads
 #
@@ -187,3 +186,5 @@ for in_feature_name in in_feature_list:
 
 
 ```
+
+This is much more efficient, and easier to read.
