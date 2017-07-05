@@ -1,10 +1,14 @@
-*  [Getting Started](https://github.com/mgechter/ra-manual/wiki/Getting-Started) 
+*  [Getting Started](https://github.com/mgechter/ra-manual/wiki/Getting-Started)
+*  General Principles
+    *  [Be a good code citizen](https://github.com/mgechter/ra-manual/wiki/Be-a-good-code-citizen)
+    *  [Program Organization](https://github.com/mgechter/ra-manual/wiki/Program-organization)
+    *  [Improving Readability](https://github.com/mgechter/ra-manual/wiki/Improving-Readability)
+    *  [Directory Structure](https://github.com/mgechter/ra-manual/wiki/Directory-Structure)
+    *  [Other Points](https://github.com/mgechter/ra-manual/wiki/Other-Points)
 *  Project Management 
     *  [Using Trello](https://github.com/mgechter/ra-manual/wiki/Using-Trello)
     *  [Tasks](https://github.com/mgechter/ra-manual/wiki/Tasks)
 *  Style Guides
-    *  [General Principles](https://github.com/mgechter/ra-manual/wiki/General-Coding-Principles)
-    *  [Directory Structure](https://github.com/mgechter/ra-manual/wiki/Directory-Structure)
     *  [Stata](https://github.com/mgechter/ra-manual/wiki/Stata)
     *  [Matlab](https://github.com/mgechter/ra-manual/wiki/Matlab)
     *  [Python](https://github.com/mgechter/ra-manual/wiki/Python)
