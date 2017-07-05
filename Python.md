@@ -144,7 +144,7 @@ arcpy.ExportXYv_stats(in_features, fields_to_save, "COMMA", outfile, "ADD_FIELD_
 ## (4) Distance from EC 6 establishments to roads
 #
 in_features    = 'firms_ec6_proj'
-near_features  = 'CBD_roads_proj'
+near_features  = 'CBD_proj'
 fields_to_save = ['firm_id','NEAR_DIST']
 outfile        = '../output/near/firms_ec6_cbd.txt'
 try:
@@ -153,5 +153,37 @@ except OSError:
     pass
 arcpy.Near_analysis(in_features, near_features, "", "NO_LOCATION", "NO_ANGLE", "PLANAR")
 arcpy.ExportXYv_stats(in_features, fields_to_save, "COMMA", outfile, "ADD_FIELD_NAMES")
+
+```
+
+Essentially the same operation is repeated 4 times. We can factorize this code to operate through a loop in exactly the same way we would do in a normal python script:
+
+```
+
+#
+## (1) Distance from EC 5 and 6 establishments to CBD and roads
+#
+
+# (i) Define lists to loop through and other settings
+in_feature_list    = ['firms_ec5_proj','firms_ec6_proj']
+near_feature_list  = ['OSM_roads','CBD']
+fields_to_save = ['firm_id','NEAR_DIST']
+
+# (ii) Now run loop to compute distance for each combination of datasets
+for in_feature_name in in_feature_list:
+    for near_feature_name in near_feature_list:
+        # Define settings
+        in_feature   = 'firms_' + in_feature_name + '_proj'
+        near_feature = near_feature_name + '_proj'
+        outfile      = '../output/near/firms_' + in_feature_name + '_' + near_feature_name + '.txt'
+        
+        # Run near analysis and save
+        try:
+            os.remove(outfile)
+        except OSError:
+            pass
+        arcpy.Near_analysis(in_features, near_features, "", "NO_LOCATION", "NO_ANGLE", "PLANAR")
+        arcpy.ExportXYv_stats(in_features, fields_to_save, "COMMA", outfile, "ADD_FIELD_NAMES")
+
 
 ```
