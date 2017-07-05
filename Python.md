@@ -83,3 +83,75 @@ arcpy.CopyFeatures_management('firm_locations', '/GIS/EC/working_gdbs/firms_to_w
 ```
 
 The first option is a lot clearer.
+
+Note that you can also change the cwd in Arcpy using `arcpy.env.workspace` e.g.
+
+```
+import arcpy, os
+arcpy.env.workspace = "X:\\Data\\Colombia\\Map\\MR_0615.gdb\\HistoricalMaps_Project"
+```
+
+## Using loops instead of functions to reduce redundancy
+
+While the advantage of working with linear programming in Arcpy is that it allows you to copy and paste code into the console to explore and debug what's happening in real time, one disadvantage is that it introduces the opportunity for redundancy.
+
+For example, suppose we're trying to compute the distance between firms in two datasets (EC 5 and EC 6) and some spatial feature classes (such as roads and the CBD):
+
+```
+#
+## (1) Distance from EC 5 establishments to roads
+#
+in_features    = 'firms_ec5_proj'
+near_features  = 'OSM_roads_proj'
+fields_to_save = ['firm_id','NEAR_DIST']
+outfile        = '../output/near/firms_ec5_roads.txt'
+try:
+    os.remove(outfile)
+except OSError:
+    pass
+arcpy.Near_analysis(in_features, near_features, "", "NO_LOCATION", "NO_ANGLE", "PLANAR")
+arcpy.ExportXYv_stats(in_features, fields_to_save, "COMMA", outfile, "ADD_FIELD_NAMES")
+
+#
+## (2) Distance from EC 5 establishments to CBD
+#
+in_features    = 'firms_ec5_proj'
+near_features  = 'CBD_proj'
+fields_to_save = ['firm_id','NEAR_DIST']
+outfile        = '../output/near/firms_ec5_CBD.txt'
+try:
+    os.remove(outfile)
+except OSError:
+    pass
+arcpy.Near_analysis(in_features, near_features, "", "NO_LOCATION", "NO_ANGLE", "PLANAR")
+arcpy.ExportXYv_stats(in_features, fields_to_save, "COMMA", outfile, "ADD_FIELD_NAMES")
+
+#
+## (3) Distance from EC 6 establishments to roads
+#
+in_features    = 'firms_ec6_proj'
+near_features  = 'OSM_roads_proj'
+fields_to_save = ['firm_id','NEAR_DIST']
+outfile        = '../output/near/firms_ec6_roads.txt'
+try:
+    os.remove(outfile)
+except OSError:
+    pass
+arcpy.Near_analysis(in_features, near_features, "", "NO_LOCATION", "NO_ANGLE", "PLANAR")
+arcpy.ExportXYv_stats(in_features, fields_to_save, "COMMA", outfile, "ADD_FIELD_NAMES")
+
+#
+## (4) Distance from EC 6 establishments to roads
+#
+in_features    = 'firms_ec6_proj'
+near_features  = 'CBD_roads_proj'
+fields_to_save = ['firm_id','NEAR_DIST']
+outfile        = '../output/near/firms_ec6_cbd.txt'
+try:
+    os.remove(outfile)
+except OSError:
+    pass
+arcpy.Near_analysis(in_features, near_features, "", "NO_LOCATION", "NO_ANGLE", "PLANAR")
+arcpy.ExportXYv_stats(in_features, fields_to_save, "COMMA", outfile, "ADD_FIELD_NAMES")
+
+```
