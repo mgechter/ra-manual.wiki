@@ -56,3 +56,29 @@ import delimited using "$raw_dir/SECC/Maharashtra.csv", clear
 This will make the script easier to read, especially by giving the directories intuitive names.
 
 These same principles are equally important across languages, especially in ArcPy where we will use many references to file directories.
+
+## Save long strings as variables
+
+Often in highly functional languages such as Python and Matlab you will pass arguments to subfunctions, which in many cases will be strings. For example,
+
+```
+geocode_addresses("../../raw/addresses/address_list_cleaned.csv", "../output/address_geocoded.csv",1)
+``` 
+
+This is really hard to understand at a glance what's going on. What are these long strings? What is the option 1? Instead you should store the inputs to the function as local variables whose names immediately indicate what the input is:
+
+```
+input_addresses   = "../../raw/addresses/address_list_cleaned.csv"
+output_addresses  = "../output/address_geocoded.csv"
+use_google_places = 1
+geocode_addresses(input_addresses, output_addresses, use_google_places)
+```
+
+Much better.
+
+When the inputs to a function exceed 100 characters, you should break over lines e.g.
+
+```
+geocode_addresses(input_addresses1, input_addresses2, input_addresses3, 
+                  output_addresses, use_google_places)
+```
