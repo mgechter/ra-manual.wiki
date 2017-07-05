@@ -6,7 +6,7 @@ Each task should have an assignee and reviewer. Both members should be assigned 
 - The assignee should have "X is working on" label on the card when they are working on it
 - The reviewer should have "For X review" label on the card
 
-It is the responsibility of the card's author to assign both assignee and reviewer to the card.
+It is the responsibility of the card's author to assign both assignee and reviewer to the card. The reviewer should be Mike or Nick.
 
 ## Task Description and Deliverables
 
@@ -53,4 +53,3 @@ It is not typically the job of the peer reviewer to go over every detail of the 
 Once a peer review is complete, the reviewer should make a comment on the card making clear the review is complete and move the task to "Done".
 
 Review should be completed within one week of assignment for review.
-
