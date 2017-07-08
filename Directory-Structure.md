@@ -11,7 +11,11 @@ readme.txt
 
 The readme.txt should describe what the directory does, and what are the outputs.
 
-The /temp/ directory is not checked in to Github; this is where you should store anything you want to save during your work in the directory but is not a final output of the code.
+The /temp/ directory is not checked in to Github; this is where you should store anything you want to save during your work in the directory but is not a final output of the code. To ensure nothing in the directory is checked in, when you create /temp/, put a `.gitignore` file inside it with the text:
+
+```
+*
+```
 
 In cases where there are dependent functions, e.g. in Matlab, these should be stored in /code/depends/. It's perfectly fine to make multiple subdirectories in /depends/ if it makes things clearer.
 
