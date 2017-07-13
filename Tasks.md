@@ -39,6 +39,10 @@ Once you have finished a task, you should:
 - You should then write a final comment tagging the reviewer (e.g. @mgechter this task is now ready for review)
 - Move the card from the current list to the "For Review" list next to done.
 
+## Keep it short!
+
+Each task should have a narrowly defined description. If you have a large tasks involving many components, or need to do follow up work continuing on from an old task (e.g. you found some data, and now have to clean and analyze it), please make separate tasks for each component. Many cards with narrowly defined objectives and outputs are easier to navigate, digest and review than single cards with many comments.
+
 ## Reviewing Tasks
 
 The job of the peer reviewer is to verify that:
