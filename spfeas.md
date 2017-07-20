@@ -3,16 +3,10 @@
 - `cd ~/work`
 - `git clone https://YOUR_GITHUB_USERNAME@github.com/mgechter/slums-india.git`
 - `module load python/2.7` to make sure this version of python is active.
-
-```
-pip install --user beautifulsoup4 Bottleneck colorama cython joblib matplotlib numexpr numpy opencv-python pandas psutil PySAL PyYAML retrying Rtree scikit-image scikit-learn scipy six tables xmltodict
-```
-
+- `pip install --user beautifulsoup4 Bottleneck colorama cython joblib matplotlib numexpr numpy opencv-python pandas psutil PySAL PyYAML retrying Rtree scikit-image scikit-learn scipy six tables xmltodict`
 - Download the linux anaconda version for Python 2.7 from https://docs.continuum.io/anaconda/install/linux and follow the instructions
-  - When prompted, enter `/storage/work/YOUR-PSU-USERNAME/anaconda2` for the install location
-  - After completing installation, `conda list`might not work just yet, you have to complete the next step first.
-
--  To point conda to the right path, type `vi ~/.bashrc` and add the text
+- When prompted, enter `/storage/work/YOUR-PSU-USERNAME/anaconda2` for the install location. Note that the `conda` command will not work until you complete the next step
+- To add conda and (pending installation) spfeas to your path and enable headers for numpy, type `vi ~/.bashrc` and add the text
 
 ```
 module load python/2.7
