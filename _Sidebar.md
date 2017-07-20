@@ -15,3 +15,4 @@
     *  [Matlab](https://github.com/mgechter/ra-manual/wiki/Matlab)
     *  [Python](https://github.com/mgechter/ra-manual/wiki/Python)
 * Installation Instructions
+    *  [spfeas](https://github.com/mgechter/ra-manual/wiki/spfeas)
