@@ -1,7 +1,7 @@
 # PSU ACI (Linux)
 
 - `cd ~/work`
-- `git clone https://YOUR_GITHUB_USERNAME@github.com/mgechter/slums-india.git`
+- If you have not already cloned the repository: type `git clone https://YOUR_GITHUB_USERNAME@github.com/mgechter/slums-india.git`
 - `module load python/2.7` to make sure this version of python is active.
 - `pip install --user beautifulsoup4 Bottleneck colorama cython joblib matplotlib numexpr numpy opencv-python pandas psutil PySAL PyYAML retrying Rtree scikit-image scikit-learn scipy six tables xmltodict`
 - Download the linux anaconda version for Python 2.7 from https://docs.continuum.io/anaconda/install/linux and follow the instructions
