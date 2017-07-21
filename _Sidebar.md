@@ -16,3 +16,4 @@
     *  [Python](https://github.com/mgechter/ra-manual/wiki/Python)
 * Installation Instructions
     *  [spfeas](https://github.com/mgechter/ra-manual/wiki/spfeas)
+    *  [git-gui on ACI](https://github.com/mgechter/ra-manual/wiki/git-gui-on-ACI)
