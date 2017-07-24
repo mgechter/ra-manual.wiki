@@ -1,4 +1,5 @@
 1. Download the snapshot tar.gz file from http://repo.or.cz/git-gui.git/commit/ccc985126f23ff5d9ac610cb820bca48405ff5ef to `~/work/download`. Go to the url, 
+[[https://github.com/mgechter/ra-manual/blob/master/snapshot_git-gui.png]]
 2. `tar xzf ~/work/download/git-gui-ccc9851.tar.gz`
 3. Edit `~/work/download/git-gui-ccc9851/git-gui.sh`. **IN VIM:** You can do this by typing `vim ~/work/download/git-gui-ccc9851/git-gui.sh`.
 4. Change line 897 from `set default_config(gui.usettk) 1` to `set default_config(gui.usettk) [expr {[package vcompare [info patchlevel] 8.6b2] >= 0}]` and save. **IN VIM:** type `i` then do the changes. To save and quite type `ESC`, and then `:wq`.
