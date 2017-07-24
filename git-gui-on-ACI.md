@@ -1,4 +1,4 @@
-1. Download the snapshot tar.gz file from http://repo.or.cz/git-gui.git/commit/ccc985126f23ff5d9ac610cb820bca48405ff5ef to `~/work/download`. Go to the url, 
+1. Download the snapshot tar.gz file from http://repo.or.cz/git-gui.git/commit/ccc985126f23ff5d9ac610cb820bca48405ff5ef to `~/work/download`. Go to the url, and click "tar.gz"
 [[https://github.com/mgechter/ra-manual/blob/master/snapshot_git-gui.png]]
 2. `tar xzf ~/work/download/git-gui-ccc9851.tar.gz`
 3. Edit `~/work/download/git-gui-ccc9851/git-gui.sh`. **IN VIM:** You can do this by typing `vim ~/work/download/git-gui-ccc9851/git-gui.sh`.
