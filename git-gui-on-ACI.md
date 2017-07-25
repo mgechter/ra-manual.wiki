@@ -11,3 +11,5 @@ make install DESTDIR=/storage/work/mdg5396/local_software/ sharedir=/storage/wor
 ```
 
 with your PSU name instead of mdg5396. You make need to issue the command `make` from your git-gui download directory for this to work.
+
+Finally, to load the GUI type `./git-gui.sh`.
