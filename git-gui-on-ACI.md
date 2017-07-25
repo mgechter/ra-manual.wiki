@@ -13,3 +13,12 @@ make install DESTDIR=/storage/work/mdg5396/local_software/ sharedir=/storage/wor
 with your PSU name instead of mdg5396. You make need to issue the command `make` from your git-gui download directory for this to work.
 
 Finally, to load the GUI type `./git-gui.sh`.
+
+Common troubleshoots (MAC)
+---------------------------
+- If you lose connection due to a _broken pipe_, one simple fix would be to create a local ssh config file for your user profile on your Mac.  Simply create a file called config in the same directory as your ssh known_hosts file (e.g. /Users/<username>/.ssh/config) and add the following to it:
+```
+ Host aci-b.aci.ics.psu.edu
+           ServerAliveInterval 60
+```
+ 
