@@ -8,7 +8,7 @@ When writing installing instructions, oftentimes there are pieces of code specif
 
 * When including optional parts of code, use "[]" and then specify what each option does. For example:
 >To remove a non-empty folder, type
-```
-rm [-rf] <path/folder/>
-````
+>```
+>rm [-rf] <path/folder/>
+>````
 options: `r` removes the folder recursively, that is, the whole path. `f` forces the erasure, given that the folder is not empty.
