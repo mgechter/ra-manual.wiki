@@ -32,9 +32,9 @@ export PATH=/storage/home/YOUR-PSU-USERNAME/.local/bin/:$PATH
     raise ImportError('GDAL must be installed')
 ImportError: GDAL must be installed
 ````
-  1.Open `.bashrc` typing: `vim ~/.bashrc`
+1.Open `.bashrc` typing: `vim ~/.bashrc`
 
-  2. To start editing, type `i` and add the following text:
+2. To start editing, type `i` and add the following text:
 
   ```
   export PATH=/storage/work/<myPSUid>/local_software/bin:$PATH
@@ -45,7 +45,7 @@ ImportError: GDAL must be installed
   ```
   Once you're done with edits, save the changes and exit typing `ESC`+ `:wq`
 
-  3. Back in the command line, type `ln -s /usr/lib64/libjpeg.so.62 ~/work/local_software/lib64/libjpeg.so.8`
+3. Back in the command line, type `ln -s /usr/lib64/libjpeg.so.62 ~/work/local_software/lib64/libjpeg.so.8`
 
  If this doesn't work, try intalling the jpeg package:
   1. Go to the [libjpeg website](http://libjpeg.sourceforge.net/) and download the sourcecode (tarball)
