@@ -9,5 +9,6 @@ rm <path/myfile.ext>
 * When including optional parts of code, use "[]" and then specify what each option does. For example:
 >To remove a non-empty folder, type
 ```
-rm [-rf] <path/myfile.ext>
-
+rm [-rf] <path/folder/>
+````
+options: `r` removes the folder recursively, that is, the whole path. `f` forces the erasure, given that the folder is not empty.
