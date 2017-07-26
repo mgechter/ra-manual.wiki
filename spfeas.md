@@ -26,7 +26,7 @@ export PATH=/storage/home/YOUR-PSU-USERNAME/.local/bin/:$PATH
 - At this point spfeas should be installed and ready to use. To test it type `spfeas -h`. The help section should be printed in your terminal.
 
 
-**If when using spfeas, you get an ImportError like this...**
+**If when using spfeas, you get an ImportError like this:**
 ```
   File "/storage/home/axl5463/.local/lib/python2.7/site-packages/mpglue/vector_tools.py", line 36, in <module>
     raise ImportError('GDAL must be installed')
