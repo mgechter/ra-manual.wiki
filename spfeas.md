@@ -25,6 +25,8 @@ export PATH=/storage/home/<YOUR-PSU-USERNAME>/.local/bin/:$PATH
 - `pip install --user /storage/work/<YOUR-PSU-USERNAME>/slums-india/spfeas`
 - At this point spfeas should be installed and ready to use. To test it type `spfeas -h`. The help section should be printed in your terminal.
 
+---
+If SpFeas doesn't work
 
 * **If when using spfeas, you get an ImportError like this:**
 ```
@@ -69,12 +71,23 @@ make install
 
 * **If you get an error like:**
 
-`Intel MKL FATAL ERROR: Cannot load libmkl_avx2.so or libmkl_def.so.``
+`Intel MKL FATAL ERROR: Cannot load libmkl_avx2.so or libmkl_def.so.`
 
 Then try 
 ```
 conda install nomkl numpy scipy scikit-learn numexpr
 conda remove mkl mkl-service
+```
+
+* **If you get an error like:**
+
+```
+  File "mpglue/classification/_morph_cells.pyx", line 22, in init mpglue.classification._morph_cells (mpglue/classification/_morph_cells.c:18498)
+ImportError: Pymorph must be installed
+```
+Then try 
+```
+pip install pymorph
 ```
 -----------
 
