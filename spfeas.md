@@ -58,7 +58,7 @@ ImportError: GDAL must be installed
 cd ~/work/download/
 tar xzf jpegsrc.v6b.tar.gz
 rm -rf jpegsrc.v6b.tar.gz
-mkdir /storage/work/yourPSUid/local_software/bin/
+mkdir /storage/work/<YOUR-PSU-USERNAME>/local_software/bin/
 mkdir -p /storage/work/<YOUR-PSU-USERNAME>/local_software/man/man1/
 cd ./jpeg-6b
 ./configure --prefix=/storage/work/<YOUR-PSU-USERNAME>/local_software
@@ -93,14 +93,14 @@ These are the steps that worked for me to install mpglue and spfeas:
 
 2. Type (this corrects missing headers for numpy):
 
-   ``` export CFLAGS=-I/Users/ale/anaconda2/lib/python2.7/site-packages/numpy/core/include/ ```
+   ``` export CFLAGS=-I/<YOUR/HOME/PATH>/anaconda2/lib/python2.7/site-packages/numpy/core/include/ ```
 
    ``` export CC=gcc-6```
 You can actually add this to `~/.bashrc`, but it dind't work for me, so I typed it directly in the terminal.
 
 3. change the directory to the path for spfeas in your cloned repository, in my case I typed:
 
-   ```cd /Users/ale/slums-india/spfeas/```
+   ```cd /<YOUR/HOME/PATH>/slums-india/spfeas/```
 
 4.  Type: 
 
@@ -110,11 +110,11 @@ You can actually add this to `~/.bashrc`, but it dind't work for me, so I typed 
 ***NOTE***:This step may not be needed if you use the alternative in step 5.
 
 5. ***Alternative***:I think steps 3-4 can also be executed by just typing 
-```pip install /Users/ale/slums-india/mpglue/``` 
+```pip install /<YOUR/HOME/PATH>/slums-india/mpglue/``` 
 
 Now, to install spfeas type (substitute the path of spfeas with your own):
 
-  ```pip install /Users/ale/slums-india/spfeas```
+  ```pip install /<YOUR/HOME/PATH>/slums-india/spfeas```
 
 And you have installed spfeas!!
 
