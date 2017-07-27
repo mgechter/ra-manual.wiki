@@ -17,6 +17,7 @@ export CFLAGS=-I/storage/work/<YOUR-PSU-USERNAME>/anaconda2/lib/python2.7/site-p
 
 # spfeas
 export PATH=/storage/home/<YOUR-PSU-USERNAME>/.local/bin/:$PATH
+export PYTHONPATH=~/.local/lib/python2.7/site-packages:$PYTHONPATH
 ```
 
 - Close the terminal and log back in
@@ -46,7 +47,6 @@ ImportError: GDAL must be installed
   export LD_LIBRARY_PATH=/storage/work/<myPSUid>/local_software/lib64:$LD_LIBRARY_PATH
   export C_INCLUDE_PATH=/storage/work/<myPSUid>/local_software/include:$C_INCLUDE_PATH
   export CPLUS_INCLUDE_PATH=/storage/work/<myPSUid>/local_software/include:$CPLUS_INCLUDE_PATH
-  export PYTHONPATH=~/.local/lib/python2.7/site-packages:$PYTHONPATH
   ```
   Once you're done with edits, save the changes and exit typing `ESC`+ `:wq`
 
