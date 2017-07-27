@@ -53,10 +53,10 @@ ImportError: GDAL must be installed
 3. Back in the command line, type `ln -s /usr/lib64/libjpeg.so.62 ~/work/local_software/lib64/libjpeg.so.8`
 
  If this doesn't work, try intalling the jpeg package:
-  a. Go to the [libjpeg website](http://libjpeg.sourceforge.net/) and download the sourcecode (tarball)
-  b. To transfer the file to ACI, in your terminal, type `scp -r ~/Downloads/jpegsrc.v6b.tar.gz psuid@aci-b.aci.ics.psu.edu:~/work/download/`
-  c. Now, open a session in ACI and type `mkdir ~/work/local_software` (If it already exists, skip this step)
-  d. To build, and install libjpeg, we type:
+  + Go to the [libjpeg website](http://libjpeg.sourceforge.net/) and download the sourcecode (tarball)
+  + To transfer the file to ACI, in your terminal, type `scp -r ~/Downloads/jpegsrc.v6b.tar.gz psuid@aci-b.aci.ics.psu.edu:~/work/download/`
+  + Now, open a session in ACI and type `mkdir ~/work/local_software` (If it already exists, skip this step)
+  + To build, and install libjpeg, we type:
 
 ```
 cd ~/work/download/
