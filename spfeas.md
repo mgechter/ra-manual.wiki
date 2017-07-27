@@ -26,7 +26,7 @@ export PATH=/storage/home/<YOUR-PSU-USERNAME>/.local/bin/:$PATH
 - At this point spfeas should be installed and ready to use. To test it type `spfeas -h`. The help section should be printed in your terminal.
 
 
-**If when using spfeas, you get an ImportError like this:**
+* **If when using spfeas, you get an ImportError like this:**
 ```
   File "/storage/home/<YOUR-PSU-USERNAME>/.local/lib/python2.7/site-packages/mpglue/vector_tools.py", line 36, in <module>
     raise ImportError('GDAL must be installed')
@@ -42,6 +42,7 @@ ImportError: GDAL must be installed
   export LD_LIBRARY_PATH=/storage/work/<myPSUid>/local_software/lib64:$LD_LIBRARY_PATH
   export C_INCLUDE_PATH=/storage/work/<myPSUid>/local_software/include:$C_INCLUDE_PATH
   export CPLUS_INCLUDE_PATH=/storage/work/<myPSUid>/local_software/include:$CPLUS_INCLUDE_PATH
+  export PYTHONPATH=~/.local/lib/python2.7/site-packages:$PYTHONPATH
   ```
   Once you're done with edits, save the changes and exit typing `ESC`+ `:wq`
 
@@ -66,7 +67,15 @@ make install
 ```
 **NOTE:** Since normal users cannot write to the global tree (and it would not be useful to do so, since this part of the system is not shared to the compute nodes), packages need to installed locally. For standard Linux build systems, this is normally accomplished using the --prefix option (note that -- is two -) for configure.
 
+* **If you get an error like:**
 
+`Intel MKL FATAL ERROR: Cannot load libmkl_avx2.so or libmkl_def.so.``
+
+Then try 
+```
+conda install nomkl numpy scipy scikit-learn numexpr
+conda remove mkl mkl-service
+```
 -----------
 
 # Mac
