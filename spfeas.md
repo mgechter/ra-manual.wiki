@@ -87,6 +87,7 @@ These are the steps that worked for me to install mpglue and spfeas:
    ``` export CFLAGS=-I/Users/ale/anaconda2/lib/python2.7/site-packages/numpy/core/include/ ```
 
    ``` export CC=gcc-6```
+You can actually add this to `~/.bashrc`, but it dind't work for me, so I typed it directly in the terminal.
 
 3. change the directory to the path for spfeas in your cloned repository, in my case I typed:
 
@@ -99,7 +100,7 @@ These are the steps that worked for me to install mpglue and spfeas:
 
 ***NOTE***:This step may not be needed if you use the alternative in step 5.
 
-5. ***Alternative***:I think this step can also be executed by just typing 
+5. ***Alternative***:I think steps 3-4 can also be executed by just typing 
 ```pip install /Users/ale/slums-india/mpglue/``` 
 
 Now, to install spfeas type (substitute the path of spfeas with your own):
