@@ -23,7 +23,8 @@ export PATH=/storage/home/<YOUR-PSU-USERNAME>/.local/bin/:$PATH
 - `conda install gdal`
 - `pip install --user /storage/work/<YOUR-PSU-USERNAME>/slums-india/mpglue`
 - `pip install --user /storage/work/<YOUR-PSU-USERNAME>/slums-india/spfeas`
-- At this point spfeas should be installed and ready to use. To test it type `spfeas -h`. The help section should be printed in your terminal.
+
+At this point spfeas should be installed and ready to use. To test it type `spfeas -h`. The help section should be printed in your terminal.
 
 ---
 If SpFeas doesn't work, these are some solutions to problems we've encountered.
