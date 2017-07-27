@@ -27,7 +27,7 @@ export PYTHONPATH=~/.local/lib/python2.7/site-packages:$PYTHONPATH
 
 At this point spfeas should be installed and ready to use. To test it type `spfeas -h`. The help section should be printed in your terminal.
 
----
+___
 
 ## If SpFeas doesn't work, these are some solutions to problems we've encountered.
 
@@ -72,7 +72,7 @@ make install
 ```
 **NOTE:** Since normal users cannot write to the global tree (and it would not be useful to do so, since this part of the system is not shared to the compute nodes), packages need to installed locally. For standard Linux build systems, this is normally accomplished using the --prefix option (note that -- is two -) for configure.
 
----
+___
 
 ### ***You get an MKL FATAL ERROR:***
 
@@ -83,7 +83,7 @@ Then try
 conda install nomkl numpy scipy scikit-learn numexpr
 conda remove mkl mkl-service
 ```
----
+___
 
 ### ***You get an ImportError like this:***
 
