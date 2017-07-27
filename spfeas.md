@@ -26,9 +26,10 @@ export PATH=/storage/home/<YOUR-PSU-USERNAME>/.local/bin/:$PATH
 - At this point spfeas should be installed and ready to use. To test it type `spfeas -h`. The help section should be printed in your terminal.
 
 ---
-If SpFeas doesn't work
+If SpFeas doesn't work, this are some solutions to problems we've encountered.
 
-* **If when using spfeas, you get an ImportError like this:**
+* ***You get an ImportError like this:***
+
 ```
   File "/storage/home/<YOUR-PSU-USERNAME>/.local/lib/python2.7/site-packages/mpglue/vector_tools.py", line 36, in <module>
     raise ImportError('GDAL must be installed')
@@ -69,7 +70,7 @@ make install
 ```
 **NOTE:** Since normal users cannot write to the global tree (and it would not be useful to do so, since this part of the system is not shared to the compute nodes), packages need to installed locally. For standard Linux build systems, this is normally accomplished using the --prefix option (note that -- is two -) for configure.
 
-* **If you get an error like:**
+* ***MKL FATAL ERROR:***
 
 `Intel MKL FATAL ERROR: Cannot load libmkl_avx2.so or libmkl_def.so.`
 
@@ -79,7 +80,7 @@ conda install nomkl numpy scipy scikit-learn numexpr
 conda remove mkl mkl-service
 ```
 
-* **If you get an error like:**
+* ***You get an ImportError like this:***
 
 ```
   File "mpglue/classification/_morph_cells.pyx", line 22, in init mpglue.classification._morph_cells (mpglue/classification/_morph_cells.c:18498)
@@ -89,6 +90,7 @@ Then try
 ```
 pip install pymorph
 ```
+
 -----------
 
 # Mac
