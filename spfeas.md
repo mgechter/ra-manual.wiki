@@ -26,7 +26,7 @@ export PATH=/storage/home/<YOUR-PSU-USERNAME>/.local/bin/:$PATH
 - At this point spfeas should be installed and ready to use. To test it type `spfeas -h`. The help section should be printed in your terminal.
 
 ---
-If SpFeas doesn't work, this are some solutions to problems we've encountered.
+If SpFeas doesn't work, these are some solutions to problems we've encountered.
 
 * ***You get an ImportError like this:***
 
