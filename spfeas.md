@@ -70,6 +70,7 @@ make
 make install
 ```
 **NOTE:** Since normal users cannot write to the global tree (and it would not be useful to do so, since this part of the system is not shared to the compute nodes), packages need to installed locally. For standard Linux build systems, this is normally accomplished using the --prefix option (note that -- is two -) for configure.
+---
 
 ### ***You get an MKL FATAL ERROR:***
 
@@ -80,6 +81,7 @@ Then try
 conda install nomkl numpy scipy scikit-learn numexpr
 conda remove mkl mkl-service
 ```
+---
 
 ### ***You get an ImportError like this:***
 
