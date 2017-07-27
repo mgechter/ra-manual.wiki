@@ -89,7 +89,7 @@ ImportError: Pymorph must be installed
 ```
 Then try 
 ```
-pip install pymorph
+pip install --user pymorph
 ```
 
 -----------
