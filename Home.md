@@ -1,1 +1,3 @@
 Welcome to the ra-manual wiki!
+
+Here you'll find a guide to managing code and project management in our projects. For a general overview of good coding principles, we recommend reading the Gentzkow-Shapiro lab's [RA Guide](https://web.stanford.edu/%7Egentzkow/research/CodeAndData.pdf) and the [Github Wiki](https://github.com/gslab-econ/ra-manual/wiki/Getting-Started) of the same style guide. Much of our principles derive directly from theirs.
