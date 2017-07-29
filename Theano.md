@@ -1,4 +1,4 @@
-# PSU ACI (Linux)
+# Mac and PSU ACI (Linux)
 
 ```
 module load python/2.7
