@@ -19,3 +19,4 @@
 * Installation Instructions
     *  [spfeas](https://github.com/mgechter/ra-manual/wiki/spfeas)
     *  [git-gui on ACI](https://github.com/mgechter/ra-manual/wiki/git-gui-on-ACI)
+    *  [theano](https://github.com/mgechter/ra-manual/wiki/Theano)
