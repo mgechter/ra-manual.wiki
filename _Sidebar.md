@@ -21,7 +21,7 @@
     *  [theano](https://github.com/mgechter/ra-manual/wiki/Theano)
     *  [Compiling/installing from source on ACI](https://github.com/mgechter/ra-manual/wiki/Compiling-programs-from-source-on-ACI)
 * PSU ACI
-    *  [Useful commands](https://github.com/mgechter/ra-manual/wiki/Useful-commands)
+    *  [Useful commands](https://github.com/mgechter/ra-manual/wiki/ACI-Useful-commands)
     *  [Submitting a job](https://github.com/mgechter/ra-manual/wiki/ACI--submitting-jobs)
     *  [Common troubleshoots](https://github.com/mgechter/ra-manual/wiki/ACI--common-troubleshoots)
 
