@@ -23,5 +23,5 @@
 * PSU ACI
     *  [Useful commands](https://github.com/mgechter/ra-manual/wiki/Useful-commands)
     *  [Submitting a job](https://github.com/mgechter/ra-manual/wiki/ACI--submitting-jobs)
-    *  [theano](https://github.com/mgechter/ra-manual/wiki/Theano)
+    *  [Common troubleshoots](https://github.com/mgechter/ra-manual/wiki/ACI--common-troubleshoots)
 
