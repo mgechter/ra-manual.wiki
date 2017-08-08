@@ -20,3 +20,8 @@
     *  [git-gui on ACI](https://github.com/mgechter/ra-manual/wiki/git-gui-on-ACI)
     *  [theano](https://github.com/mgechter/ra-manual/wiki/Theano)
     *  [Compiling/installing from source on ACI](https://github.com/mgechter/ra-manual/wiki/Compiling-programs-from-source-on-ACI)
+* PSU ACI
+    *  [Useful commands](https://github.com/mgechter/ra-manual/wiki/Useful-commands)
+    *  [git-gui on ACI](https://github.com/mgechter/ra-manual/wiki/git-gui-on-ACI)
+    *  [theano](https://github.com/mgechter/ra-manual/wiki/Theano)
+    *  [Compiling/installing from source on ACI](https://github.com/mgechter/ra-manual/wiki/Compiling-programs-from-source-on-ACI)
