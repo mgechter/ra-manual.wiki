@@ -19,6 +19,8 @@ The /temp/ directory is not checked in to Github; this is where you should store
 
 In cases where there are dependent functions, e.g. in Matlab, these should be stored in /code/depends/. It's perfectly fine to make multiple subdirectories in /depends/ if it makes things clearer.
 
+Folder names should not include spaces since this may create difficulties when coding. Use underscore, "_", when needed.
+
 ## Contents of /output/
 
 It's key that the contents of /output/ is easily scannable. We don't want output folders with huge numbers of files with unclear names. So:
