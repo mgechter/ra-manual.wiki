@@ -1,3 +1,14 @@
+## Workflow
+
+The workflow for working on Trello is as follows:
+
+1. *Make a Task Card with Description* We may give you a task in person in which case it is your responsibility to write up a card for the task on Trello. The title should be short and informative, and there should be a sufficiently detailed description so that a quick glance will tell the reader what the purpose of the task is and the proposed methodology, what the inputs are (and where they can be found) and what the outputs are (and where they can be found). If we assign a card without a description to you on Trello, the first step is to fill out the description. If there is a clear methodology to be followed on the task ex-ante (e.g. step 1: download shapefiles, step 2: edit boundaries, step 3: save to /output/) then this should be added, but if the task is more open ended then just the purpose is fine.
+
+2. *Assign a reviewer* Before work is started, a grad-RA should be assigned to review the task using the "X to review" label. It is the assignee's to pick a reviewer if one has not been assigned.
+
+3. *Write a Summary Post and Move to Review* When work is complete, write one comment on the card summarizing (i) the purpose of the task, (ii) the work you did and (iii) where the output can be found, tag your review and then move the card to the "For Review" list.
+
+
 ## "Working on" labels
 
 Each of you should have a label "X in working on" in Trello. At any point in time, this should be assigned to one card (it may temporarily increase to more than one if there's a surge in activity). Make sure this is always adhered to. You should be a member of any card that you are working on.
