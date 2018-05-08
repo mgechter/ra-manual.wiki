@@ -4,7 +4,7 @@ Always use the functional format (see [General Coding Principles](https://github
 
 ## Define relative paths at the beginning of a script
 
-As noted in [General Coding Principles](https://github.com/mgechter/ra-manual/wiki/General-Coding-Principles#define-path-locations-at-the-top-of-a-script) you should define relative paths at the top of a script. So for example, we might have 
+As noted in [Improving Readability](https://github.com/mgechter/ra-manual/wiki/Improving-Readability) you should define relative paths at the top of a script. So for example, we might have 
 
 ```
 *
