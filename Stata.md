@@ -1,6 +1,6 @@
 ## Functional vs Linear Format
 
-Always use the functional format (see [General Coding Principles](https://github.com/mgechter/ra-manual/wiki/General-Coding-Principles#functional-vs-linear-format))
+Always use the functional format (see [Program Organization](https://github.com/mgechter/ra-manual/wiki/Program-organization))
 
 ## Define relative paths at the beginning of a script
 
