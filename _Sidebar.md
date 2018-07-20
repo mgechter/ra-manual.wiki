@@ -7,6 +7,7 @@
     *  [Referencing files in scripts](https://github.com/mgechter/ra-manual/wiki/Referencing-files-in-scripts)
     *  [Local and global variables](https://github.com/mgechter/ra-manual/wiki/Local-and-global-variables)
     *  [Using Github](https://github.com/mgechter/ra-manual/wiki/Using-Github)
+    *  [Large files sharing](https://github.com/mgechter/ra-manual/wiki/Large-files-sharing)
     *  [Writing installing instructions or code samples](https://github.com/mgechter/ra-manual/wiki/Writing-installing-instructions-or-code-samples)
 *  Project Management 
     *  [Using Trello](https://github.com/mgechter/ra-manual/wiki/Using-Trello)
