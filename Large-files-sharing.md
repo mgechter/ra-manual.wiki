@@ -14,15 +14,22 @@ Copying to the Large Files Directory should be done from within the code to ensu
 When producing or using large files, we specify large files and Github directories at the beginning of the code and then construct all the manipulations in the code relative to these paths.
 
 Code example for Python for user "ndogh" is:
-`if getpass.getuser()=='ndogh':
+
+```
+if getpass.getuser()=='ndogh':
     working_dir = 'C:/Users/ndogh/Documents/slums-india'
-    box_dir='C:/Users/ndogh/Box/Indian Slums/large_files'`
+    box_dir='C:/Users/ndogh/Box/Indian Slums/large_files'
+```
+
 
 Code example for Stata for user "ndogh" is:
-`if "`c(username)'"=="ndogh" {
+
+```
+if "`c(username)'"=="ndogh" {
 	cd "C:/Users/ndogh/Documents/slums-india/cleaning/spatial_characteristics/code"
 	global large_files_dir "C:/Users/ndogh/Box/Indian Slums/large_files"
-                               }`
+                               }
+```
 
 The readme file of the directory, producing large files should explicitly indicate the list of large files and where they can be found.
 
