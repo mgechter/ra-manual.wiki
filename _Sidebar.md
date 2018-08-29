@@ -16,6 +16,7 @@
     *  [Stata](https://github.com/mgechter/ra-manual/wiki/Stata)
     *  [Matlab](https://github.com/mgechter/ra-manual/wiki/Matlab)
     *  [Python](https://github.com/mgechter/ra-manual/wiki/Python)
+    *  [Julia](https://github.com/mgechter/ra-manual/wiki/Julia)
 * Installation Instructions
     *  [spfeas](https://github.com/mgechter/ra-manual/wiki/spfeas)
     *  [git-gui on ACI](https://github.com/mgechter/ra-manual/wiki/git-gui-on-ACI)
