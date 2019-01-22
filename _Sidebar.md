@@ -11,6 +11,7 @@
     *  [Writing installing instructions or code samples](https://github.com/mgechter/ra-manual/wiki/Writing-installing-instructions-or-code-samples)
 *  Project Management 
     *  [Using Trello](https://github.com/mgechter/ra-manual/wiki/Using-Trello)
+    *  [Using github Projects](https://github.com/mgechter/ra-manual/wiki/Using-github-Projects)
     *  [Tasks](https://github.com/mgechter/ra-manual/wiki/Tasks)
 *  Style Guides
     *  [Stata](https://github.com/mgechter/ra-manual/wiki/Stata)
