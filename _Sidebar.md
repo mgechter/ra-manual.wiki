@@ -12,7 +12,7 @@
 *  Project Management 
     *  [Using Trello](https://github.com/mgechter/ra-manual/wiki/Using-Trello)
     *  [Tasks](https://github.com/mgechter/ra-manual/wiki/Tasks)
-    *  [Using github Projects](https://github.com/mgechter/ra-manual/wiki/Using-github-Projects)
+    *  [Using github Projects](https://github.com/mgechter/ra-manual/wiki/Using-github-Projects-to-manage-tasks)
 *  Style Guides
     *  [Stata](https://github.com/mgechter/ra-manual/wiki/Stata)
     *  [Matlab](https://github.com/mgechter/ra-manual/wiki/Matlab)
