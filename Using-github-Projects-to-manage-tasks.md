@@ -1,4 +1,4 @@
-A task is a concrete piece of work for a project, and takes the form of an issue on a github Project. It may be written by an RA directly, or by one of us.
+A task is a concrete piece of work for a project, and takes the form of an issue on a [github Project](https://help.github.com/articles/about-project-boards/). It may be written by an RA directly, or by one of us.
 
 ## Workflow
 
