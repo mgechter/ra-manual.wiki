@@ -31,7 +31,7 @@ You should comment on the issue as you progress on the task:
 Once you have finished a task, you should:
 - Ensure that the deliverable meets our standards as outlined above
 - Write a final comment in the thread with:
-    - A detailed summary of the work you have done
+    - A detailed summary of the work you have done. Note the line numbers of added/modified code. 
     - Where the output is stored
     - A reference to the github commit where the work is completed.
 - You should then write a final comment tagging the reviewer (e.g. @mgechter this task is now ready for review)
