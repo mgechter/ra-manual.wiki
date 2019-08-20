@@ -30,6 +30,47 @@ Folder names should not include spaces since this may create difficulties when c
 ## Readme
 The readme.txt should contain (i) a description section that provides a heuristic description of what a directory does and what are its outputs and (ii) a notes section that provides a list of the files contained and a brief one sentence or less description. If there are many files and the program names in /code/ and sub-folder names in /output/ are immediately understandable, the notes section can be shortened or omitted.
 
+An example:
+
+```
+DESCRIPTION
+====================================================================
+This directory runs employment and firm count regressions using the
+
+1)city blocks as units of observation. 
+2)election wards as units of observation.
+3)RR subzones as units of observation.
+
+This is the final step in the 
+
+Employment regressions pipeline:
+--------------------------------
+/GIS/EC/; /GIS/city_blocks/; /GIS/Ready_Reckoner/; /GIS/Election_Wards/;
+==>
+/cleaning/spatial_characteristics/
+==>
+/cleaning/ec/2_ec_microdata/
+==>
+/analysis/ec_regressions/
+
+NOTES
+====================================================================
+/code/1_employment_regressions_city_blocks.do: 
+		Goal: Run employment regressions, using city blocks geography.	
+		Source: /cleaning/ec/2_ec_microdata/output/
+		Output: log files and tex tables are stored in /output/	
+			
+/code/2_employment_regressions_election_wards.do: 
+		Goal: Run employment regressions, using election wards geography.		
+		Source: /cleaning/ec/2_ec_microdata/output/
+		Output: log files and tex tables are stored in /output/	
+		
+/code/3_employment_regressions_RR_subzones.do: 
+		Goal: Run employment regressions, using RR subzones geography.		
+		Source: /cleaning/ec/2_ec_microdata/output/
+		Output: log files and tex tables are stored in /output/
+```
+
 ## Contents of /output/
 
 It's key that the contents of /output/ is easily scannable. We don't want output folders with huge numbers of files with unclear names. So:
