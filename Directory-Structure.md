@@ -30,7 +30,7 @@ Folder names should not include spaces since this may create difficulties when c
 ## Readme
 The readme.txt should contain (i) a description section that provides a heuristic description of what a directory does and what are its outputs and (ii) a notes section that provides a list of the files contained and a brief one sentence or less description. If there are many files and the program names in /code/ and sub-folder names in /output/ are immediately understandable, the notes section can be shortened or omitted.
 
-An example:
+A (fairly detailed) example:
 
 ```
 DESCRIPTION
