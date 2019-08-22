@@ -91,6 +91,9 @@ The aim is to make it readable and scannable.
 ## Contents of /supp/
 Anything that is not /code/ or /output/ should be placed in /supp/. For example, you might digitize some GIS data in Google Earth by hand that's saved in a kml file.
 
+## Contents of /code/
+In some work you will have submit scripts to submit to computing clusters. These should go in /code/submit. A brief summary should be included in the readme to explain how to use those scripts to submit jobs.
+
 ## Directory trees
 Use as many folders within /output/ and /supp/ so as to make its contents immediately readable. For example, suppose a project involves locating manufacturing plants and computing some statistics of where they're located across space and the total number of output files is 60. If all are placed in /output/ that makes it very difficult to the reader to quickly scan the directory and understand at a glance what's produced. Instead, if /output/ contains two folders called /location_shapefiles/ and /factory_summary_stats/, it's immediate at a glance what's being produced. 
 
