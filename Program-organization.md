@@ -90,11 +90,10 @@ Functions should not typically be longer than 200 lines. If your function is muc
 
 ## Commenting at the top of programs
 
-At the top of main programs (that is, not sub functions in /depends/), you should add a 4-line block of comment line beginnings and include on the 2nd line a brief description of the script. For example, in Stata
+At the top of main programs (that is, not sub functions in /depends/), you should add a brief comment block with the title of the program. The aim of the program is summarized in the readme, but this helps guide the eye and remind (from the name) the user of the purpose of the script.
 
 ```
 *
-* 1_ReadRawData.do: This script reads in raw data and 
-*                   prepares them for analysis
+* 1_ReadRawData.do
 *
 ```
