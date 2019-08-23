@@ -6,6 +6,11 @@ Wherever possible, use the functional format (see [General Coding Principles](ht
 
 Always store inputs to functions as local variables rather than writing them out in full. See the example on [General Coding Principles](https://github.com/mgechter/ra-manual/wiki/General-Coding-Principles#save-long-strings-as-variables).
 
+## Modules
+
+Python allows you to run scripts starting with a number (example: `2a_save_text_2002.py`) from the command line. However, importing scripts or functions of scripts that start with a number is a headache. If you need to import a numbered script, it is better to prefix its name with the letter `p` (e.g. `depends/p2_save_text.py` instead of `depends/2_save_text.py` leading to the import command `from depends.p2_save_text import save_text`).
+
+
 # Python and ArcMap
 
 ## Programming format
