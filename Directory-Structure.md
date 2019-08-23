@@ -99,7 +99,7 @@ Use as many folders within /output/ and /supp/ so as to make its contents immedi
 
 ## File naming
 
-In most languages, scripts can be saved with a number at the beginning (e.g. Stata, Python). You should save files with number prefixes in the order they should be run. For example, a cleaning directory might contain
+In most languages, scripts can be saved with a number at the beginning (e.g. Stata, Python with [a caveat for modules](Python#modules)). You should save files with number prefixes in the order they should be run. For example, a cleaning directory might contain
 
 ```
 1_readRawInputs.do
