@@ -8,6 +8,19 @@ The workflow for working on Trello is as follows:
 
 3. **Write a Summary Post and Move to Review** When work is complete, write one comment on the card summarizing (i) the purpose of the task, (ii) the work you did and (iii) where the output can be found, tag your review and then move the card to the "For Review" list.
 
+## Summary Post
+
+A summary post should provide the information listed above at the outset, and then any additional details below. For example:
+
+**Summary**
+
+*Task Purspose:* This was the purpose of the task (1-2 sentences).
+*Procedure:* This was what I did (<=5 sentences).
+*Output Location:* Clear list of where to find the output (1 sentence).
+*Additional Notes:* Any other information provided.
+
+
+
 
 ## "Working on" labels
 
