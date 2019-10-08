@@ -15,8 +15,11 @@ A summary post should provide the information listed above at the outset, and th
 **Summary**
 
 **Task Purpose:** This was the purpose of the task (1-2 sentences).
+
 **Procedure:** This was what I did (<=5 sentences).
+
 **Output Location:** Clear list of where to find the output (1 sentence).
+
 **Additional Notes:** Any other information provided.
 
 
